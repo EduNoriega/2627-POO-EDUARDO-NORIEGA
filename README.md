@@ -1,25 +1,48 @@
-class Vehiculo:
-    def __init__(self, marca, modelo, color):
-        self.marca = marca
-        self.modelo = modelo
-        self.color = color
+# Tarea - Clase Vehículo 🚗
+## Técnicas de Programación - POO
 
-    def mostrar_informacion(self):
-        print(f"Marca: {self.marca}")
-        print(f"Modelo: {self.modelo}")
-        print(f"Color: {self.color}")
+*Universidad:* Universidad Estatal Amazónica (UEA)
+*Carrera:* Tecnología de la Información
+*Semestre:* Segundo Semestre
+*Paralelo:* F
+*Materia:*  Programación Orientada a Objetos
+*Código:* UEA-L-UFB-030-F
+*Docente:* Ing. Edwin Gustavo Fernández Sánchez, Mgs.
+*Estudiante:* Eduardo Luis Noriega Peñafiel
 
-    def encender(self):
-        print(f"El vehículo {self.marca} {self.modelo} está encendido.")
+---
 
-# Utilización del primer objeto
-vehiculo1 = Vehiculo("Toyota", "Hilux", "Blanco")
-print("--- VEHÍCULO 1 ---")
-vehiculo1.mostrar_informacion()
-vehiculo1.encender()
+## Breve explicación del archivo
 
-# Utilización del segundo objeto
-vehiculo2 = Vehiculo("Chevrolet", "D-Max", "Gris")
-print("--- VEHÍCULO 2 ---")
-vehiculo2.mostrar_informacion()
-vehiculo2.encender()
+Este archivo crea una clase llamada Vehiculo.
+
+La clase tiene 3 atributos: marca, modelo y color.
+También tiene 2 métodos: mostrar_informacion, que muestra los datos del vehículo, y encender, que dice que el vehículo está encendido.
+
+Luego se crean 2 objetos:
+1. Un Toyota Hilux de color Blanco
+2. Un Chevrolet D-Max de color Gris
+
+Cada objeto muestra su información y se enciende, aplicando los conceptos de Programación Orientada a Objetos: abstracción, encapsulación, creación de clases y objetos.
+
+---
+
+## Atributos
+- marca
+- modelo
+- color
+
+## Métodos
+- mostrar_informacion(): Muestra la marca, modelo y color del vehículo
+- encender(): Muestra el mensaje de que el vehículo está encendido
+
+## Objetos creados
+1. vehiculo1 = Vehiculo("Toyota", "Hilux", "Blanco")
+2. vehiculo2 = Vehiculo("Chevrolet", "D-Max", "Gris")
+
+## Archivos de la tarea
+- clase_vehiculo.py -> Código de la clase
+- README.md -> Este archivo con la explicación
+
+## Cómo ejecutar
+python clase_vehiculo.py
