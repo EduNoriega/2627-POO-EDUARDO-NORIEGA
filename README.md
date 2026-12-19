@@ -66,6 +66,15 @@ Utiliza la clase `Mascota` para representar la entidad y organizar los datos y c
 | Datos | Procesados por las funciones | Representados mediante atributos |
 | Comportamientos | Funciones independientes | Métodos asociados a una clase |
 
+### 🍽️ Semana 04 — Organización modular de un proyecto POO (Restaurante)
+
+**Carpeta:** `Parcial 1/Semana 04/`  
+**Proyecto:** `restaurante_app/` (`modelos/producto.py`, `modelos/cliente.py`, `servicios/restaurante.py`, `main.py`)
+
+Sistema básico de gestión de restaurante organizado en módulos y paquetes que separa modelos, servicios y el punto de entrada.
+
+**Conceptos aplicados:** clases, objetos, constructor `__init__()`, atributos, métodos, método especial `__str__()`, relación entre objetos, modularidad e importaciones.
+
 ---
 
 ## ▶️ Requisitos y ejecución
