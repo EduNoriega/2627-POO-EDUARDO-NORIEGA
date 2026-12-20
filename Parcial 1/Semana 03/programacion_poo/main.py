@@ -1,3 +1,6 @@
+from mascota import Mascota
+
+
 def registrar_mascota(numero: int) -> Mascota:
     """Solicita los datos y construye un objeto Mascota."""
     print(f"\nRegistro de la mascota {numero}")
